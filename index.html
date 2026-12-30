@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klaim Domain Gratis untuk Proyek &amp; Portofolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<header class="hero">
+  <div class="wrap"><div class="glass tilt">
+    <h1>Klaim Domain Gratis untuk Proyek &amp; Portofolio Kamu!</h1>
+    <p>Wujudkan website impian tanpa biaya tahunan. Cocok untuk tugas sekolah, portofolio pribadi, atau proyek kreatif lainnya.</p>
+    <div class="banner">GRATIS Domain Kustom (.my.id / .web.id / .biz.id)!<br>Daftar Sekarang — Aktivasi Cepat &amp; Mudah.</div>
+    <a class="btn" href="#daftar">Isi Formulir Pendaftaran</a>
+  </div></div>
+</header>
+
+<main class="wrap" id="daftar">
+  <form class="glass card" id="formulir">
+    <h2>Formulir Pendaftaran</h2>
+    <p class="hint">Semua kolom wajib diisi.</p>
+
+    <label for="nama">Nama Lengkap</label>
+    <input type="text" id="nama" placeholder="Rasyid Zuhayr" autocomplete="name" required>
+
+    <label for="email">Email Aktif</label>
+    <input type="email" id="email" placeholder="rasyid@email.com" autocomplete="email" required>
+
+    <label for="domain">Nama Domain Pilihan</label>
+    <div class="domain">
+      <input type="text" id="domain" placeholder="portofolio-rasyid" required minlength="3" maxlength="63"
+             pattern="[a-z0-9][a-z0-9\-]*[a-z0-9]" autocapitalize="none" spellcheck="false">
+      <select id="ekstensi" aria-label="Ekstensi domain">
+        <option>.my.id</option><option>.web.id</option><option>.biz.id</option>
+      </select>
+    </div>
+    <p class="hint">Huruf kecil, angka, dan tanda hubung (-). Minimal 3 karakter.</p>
+
+    <fieldset>
+      <legend>Tujuan Website</legend>
+      <div class="pilihan">
+      <label class="choice"><input type="radio" name="tujuan" value="Portofolio" required> Portofolio</label>
+      <label class="choice"><input type="radio" name="tujuan" value="Tugas Kelas"> Tugas Kelas</label>
+      <label class="choice"><input type="radio" name="tujuan" value="Organisasi"> Organisasi</label>
+      <label class="choice"><input type="radio" name="tujuan" value="Proyek Pribadi"> Proyek Pribadi</label>
+      </div>
+    </fieldset>
+
+    <label for="deskripsi">Deskripsi Singkat</label>
+    <textarea id="deskripsi" rows="4" maxlength="500" required
+      placeholder="Website portofolio pribadi untuk menampilkan proyek web dan desain."></textarea>
+
+    <label class="choice setuju"><input type="checkbox" required> Saya setuju dengan syarat &amp; ketentuan penggunaan domain.</label>
+
+    <button class="btn btn-main" type="submit">Daftar Domain Sekarang</button>
+    <p class="hint">WhatsApp akan terbuka berisi jawabanmu. Tekan tombol kirim di WhatsApp untuk menyelesaikan pendaftaran.</p>
+  </form>
+
+  <section class="glass card" id="sukses" tabindex="-1" aria-live="polite">
+    <h2>Satu langkah lagi!</h2>
+    <p>Tekan <strong>Kirim</strong> di WhatsApp agar pendaftaranmu masuk.</p>
+    <a class="btn btn-wa" id="linkWa" target="_blank" rel="noopener">Buka WhatsApp</a>
+    <p style="margin-top:18px">Setelah pesan terkirim, permintaan domain kamu akan kami tinjau. Notifikasi status dan panduan pengaturan domain akan dikirim ke email kamu dalam waktu <strong>1x24 jam</strong>.</p>
+  </section>
+
+  <section class="glass card">
+    <h2>Syarat &amp; Ketentuan</h2>
+    <ul>
+      <li>Satu pengguna maksimal mendaftarkan <strong>1 domain gratis</strong>.</li>
+      <li>Ekstensi yang tersedia hanya <code>.my.id</code>, <code>.web.id</code>, dan <code>.biz.id</code>.</li>
+      <li>Website tidak boleh mengandung konten spam, judi, atau hal yang melanggar hukum.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>Data yang kamu isi dikirim lewat WhatsApp kepada pengelola untuk memproses pendaftaran.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
